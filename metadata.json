@@ -1,0 +1,6 @@
+{
+  "name": "GitPortfolio",
+  "description": "Automatically turns a developer's GitHub profile into a professional portfolio website and ATS-friendly resume with AI enhancements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
